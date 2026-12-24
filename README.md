@@ -75,8 +75,8 @@ Source: [original race logs](logs/race_tests.txt). These are team-reported simul
 Clone the repository and install the original dependencies:
 
 ```bash
-git clone https://github.com/marouane-zemrani/autonomous-racing-deep-learning.git
-cd autonomous-racing-deep-learning
+git clone https://github.com/marouane-zemrani/donkeysim-autonomous-racing.git
+cd donkeysim-autonomous-racing
 pip install -r requirements.txt
 ```
 
@@ -88,7 +88,7 @@ python race.py --scene mini_monaco --laps 3 --model models/race5.pt
 
 ### Alternative simulator client
 
-This fork adds an SDClient-based compatibility driver for simulator builds where the original client fails to receive camera telemetry. It requires `gym_donkeycar` in addition to the original dependencies.
+This edition includes an SDClient-based compatibility driver for simulator builds where the original client fails to receive camera telemetry. It requires `gym_donkeycar` in addition to the original dependencies.
 
 ```bash
 python test_race5_sdclient.py --check-camera
@@ -140,4 +140,4 @@ For details on iterative DAgger collection, dataset splits, configuration and mo
 
 Wendmanegda Barthélémy KABORE, Mohamed HAJJI, Bilal JAOUAD, Marouane ZEMRANI and Yassine HANNANE.
 
-This repository is Marouane Zemrani's fork of the [original team repository](https://github.com/meddhajji/donkeycar-autopilot). The original implementation, trained checkpoints, experimental results and commit history remain attributed to the team. The fork adds documentation and an alternative simulator test client. No claim of sole authorship is made.
+This independent edition builds on the [original team repository](https://github.com/meddhajji/donkeycar-autopilot). The team developed the racing policy, trained the models and recorded the benchmark results. Marouane Zemrani maintains this edition, which includes additional documentation and an [SDClient simulator test](test_race5_sdclient.py).
